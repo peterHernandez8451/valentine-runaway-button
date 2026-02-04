@@ -17,9 +17,7 @@ npm run dev
 Open the URL shown in your terminal (usually http://localhost:5173).
 At the very top there is a block labeled:
 
-✅ EDIT THESE: Project personalization / behavior tuning
-
-You can change:
+✅ EDIT THESE to Personalize the code: 
 
 - WEDDING_DATE (for the “years married” banter)
 
